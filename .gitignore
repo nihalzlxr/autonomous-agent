@@ -4,3 +4,4 @@ __pycache__/
 .env
 output/
 *.docx
+.DS_Store
